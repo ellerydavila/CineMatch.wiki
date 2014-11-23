@@ -9,3 +9,4 @@ Click the following links to view the wireframe mockup of each page:
 + [Edit Profile popup](https://www.lucidchart.com/documents/view/00f8196b-c4b2-4fb6-9d67-5e7a32355c99)
 + [CineMatch Results page](https://www.lucidchart.com/documents/view/e246aee9-d7c1-457e-94ee-1c127ba9178d)
 + [Edit Watch popup](https://www.lucidchart.com/documents/view/d4969c49-05db-4d9b-bbf6-08eed34dda5f)
++ [Add Movie popup](https://www.lucidchart.com/documents/view/f44fa407-104b-4bce-b5ab-73733d82e585)
