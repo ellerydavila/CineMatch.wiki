@@ -1,1 +1,1 @@
-Welcome to the CS360-WebApp wiki!
+Welcome to the CineMatch wiki!
